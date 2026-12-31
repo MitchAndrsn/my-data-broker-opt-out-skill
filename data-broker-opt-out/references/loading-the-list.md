@@ -1,6 +1,6 @@
 # Loading the current list
 
-The broker list is a separate public project: https://github.com/cvs0/data-brokers-list/tree/main/brokers
+The broker list is a separate public project: https://github.com/MitchAndrsn/my-data-brokers-list/tree/main/brokers
 
 Load it fresh at the start of every session and every new category. Never use a remembered or saved copy as the list to work from.
 
@@ -11,12 +11,12 @@ For pass A, use all six files to look up the sites where the user was found. For
 Use the raw file for the chosen category, and add today's date to the end:
 
 ```
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/brokers/people-search.md?fresh=YYYY-MM-DD
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/brokers/background-checks.md?fresh=YYYY-MM-DD
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/brokers/marketing.md?fresh=YYYY-MM-DD
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/brokers/credit-financial.md?fresh=YYYY-MM-DD
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/brokers/public-records.md?fresh=YYYY-MM-DD
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/brokers/other.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/brokers/people-search.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/brokers/background-checks.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/brokers/marketing.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/brokers/credit-financial.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/brokers/public-records.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/brokers/other.md?fresh=YYYY-MM-DD
 ```
 
 The date matters. Without it, a page reader can return a stored copy that is months old and missing many entries. The date makes the link new, so the live file is read.
