@@ -14,6 +14,8 @@ Use the one for the mailbox the user wants to send from:
 
 If one is already connected, use it. If not, help the user connect it: open Plugins in Claude, search for the connector, select connect, and sign in. A work or school account may need an administrator's approval. Personal opt-outs usually belong in a personal mailbox, so if the connected account looks like a work one, check before using it.
 
+**Confirm the mailbox every session, before you send or search.** The user may keep a separate address for opt-outs, and may have several mailboxes connected. Ask which address to use if you don't know, then check which address each connector really uses, for example from the sender of a recent sent message. Use only the connector that matches. If none does, stop and ask the user to connect that mailbox. Never fall back to a different one.
+
 Don't use marketing or bulk-mail services. These are personal requests and should come from the person's own address.
 
 ## Check what it can do

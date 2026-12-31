@@ -6,6 +6,20 @@ Load it fresh at the start of every session and every new category. Never use a 
 
 For pass A, use all six files to look up the sites where the user was found. For pass B, work through the one category they picked. If you've already read that file in full this session, use what you read.
 
+## Sync the fork first
+
+The list above is a fork of https://github.com/cvs0/data-brokers-list. It only gets upstream's new brokers and repaired links when it's synced, so sync it once at the start of every session, before reading any file:
+
+```
+gh repo sync MitchAndrsn/my-data-brokers-list
+```
+
+- **It worked:** go on. Tell the user in one line that the list is synced.
+- **You can't run commands, or `gh` isn't signed in:** ask the user to open https://github.com/MitchAndrsn/my-data-brokers-list and select **Sync fork > Update branch**. If they'd rather not, go on with the fork as it is, and say that it may be out of date.
+- **It fails because the branches have diverged:** the fork has its own changes. Never add `--force`, which would erase them. Tell the user, and go on with the fork as it is.
+
+A raw file can take about five minutes to show a sync. If the entry count looks old right after one, wait and read it again.
+
 ## Links
 
 Use the raw file for the chosen category, and add today's date to the end:
