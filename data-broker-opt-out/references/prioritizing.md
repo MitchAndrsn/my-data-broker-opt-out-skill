@@ -42,7 +42,7 @@ Sites that take a quick form first, then email, then anything that needs mail or
 The list project picks out major brokers in a table called "Start here" on its main page. Load it fresh, with today's date at the end:
 
 ```
-https://raw.githubusercontent.com/cvs0/data-brokers-list/main/README.md?fresh=YYYY-MM-DD
+https://raw.githubusercontent.com/MitchAndrsn/my-data-brokers-list/main/README.md?fresh=YYYY-MM-DD
 ```
 
 If you use a page reader, ask for the name of every broker in that table. The names are enough, because the category files have the links. If the table is missing, use the sites named in `finding-listings.md`, and tell the user.

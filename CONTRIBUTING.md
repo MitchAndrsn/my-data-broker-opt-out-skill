@@ -1,6 +1,6 @@
 # Contributing
 
-**Broker missing, moved or closed?** Report it to [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list). This skill reads that list live, so fixes there reach everyone.
+**Broker missing, moved or closed?** Report it to [MitchAndrsn/my-data-brokers-list](https://github.com/MitchAndrsn/my-data-brokers-list). This skill reads that list live, so fixes there reach everyone.
 
 **Improving the skill?** Open a pull request, and keep to these points:
 

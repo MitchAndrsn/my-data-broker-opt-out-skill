@@ -15,7 +15,7 @@ To begin, Claude asks for your **full name**, your **city and state**, and which
 3. **Connect.** Claude helps you connect Chrome and your email, if they aren't connected yet.
 4. **Submit.** Claude works from High to Medium to Low, and submits your request to each site. You approve the email text and the list of companies once, and Claude sends them for you. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
 
-The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list/tree/main/brokers) every time.
+The broker list is loaded fresh from [MitchAndrsn/my-data-brokers-list](https://github.com/MitchAndrsn/my-data-brokers-list/tree/main/brokers) every time.
 
 ## What it can't do
 
